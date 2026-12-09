@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nearby — see what's around you</title>
+<meta name="description" content="Nearby finds Bluetooth devices around you and names them: iPhone, Apple Watch, MacBook, AirPods, cars, trackers and more.">
+<meta name="theme-color" content="#0b0f1a">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nearby">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-watch" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="3"/><path d="M9 7l.8-4h4.4L15 7M9 17l.8 4h4.4L15 17M12 10v2.2l1.4 1"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4.5" y="5" width="15" height="10.5" rx="1.8"/><path d="M2 19h20"/></symbol>
+    <symbol id="i-desktop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-earbuds" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.2" height="6.5" rx="1.8"/><rect x="16.8" y="14" width="4.2" height="6.5" rx="1.8"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6"/><path d="M12 3.2v2"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M4.5 16l1.6-5.6A2 2 0 0 1 8 9h8a2 2 0 0 1 1.9 1.4L19.5 16"/><rect x="3" y="16" width="18" height="3.6" rx="1.5"/><circle cx="7.5" cy="17.8" r=".9"/><circle cx="16.5" cy="17.8" r=".9"/><path d="M6.5 5.2h11"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><circle cx="12" cy="14.5" r="3.8"/><circle cx="12" cy="7" r="1"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6.5 8h11a4.5 4.5 0 0 1 4.4 5.4l-.6 2.8a2.7 2.7 0 0 1-4.6 1.3L15 15.5H9l-1.7 2a2.7 2.7 0 0 1-4.6-1.3l-.6-2.8A4.5 4.5 0 0 1 6.5 8z"/><path d="M7.5 10.5v3M6 12h3"/><circle cx="16" cy="11.5" r=".6"/><circle cx="18" cy="13.2" r=".6"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7.5 14h9"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx=".8"/><path d="M9.5 2.5v4M14.5 2.5v4M9.5 17.5v4M14.5 17.5v4M2.5 9.5h4M2.5 14.5h4M17.5 9.5h4M17.5 14.5h4"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 7.2c-1.9-1.4-4.9-1-6 1.6-1.2 3 .4 7.7 2.4 9.6 1 .9 2 .9 3.6.2 1.6.7 2.6.7 3.6-.2 2-1.9 3.6-6.6 2.4-9.6-1.1-2.6-4.1-3-6-1.6z"/><path d="M12 7.2c0-1.6.9-3.1 2.6-3.7"/></symbol>
+    <symbol id="i-unknown" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1.1.9-1.1 1.6M12 16.6h.01"/></symbol>
+    <symbol id="i-bt" viewBox="0 0 24 24"><path d="M7 7.5l10 9-5 4.5V3l5 4.5-10 9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1.1.9-1.1 1.6M12 16.6h.01"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  </defs>
+</svg>
+
+<div id="app">
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><svg class="i"><use href="#i-bt"/></svg></div>
+      <div>
+        <h1>Nearby</h1>
+        <p class="tagline">Devices around you, named</p>
+      </div>
+    </div>
+    <div id="statusPill" class="pill idle" role="status" aria-live="polite"><span class="dot"></span><span id="statusText">Idle</span></div>
+  </header>
+
+  <main>
+    <!-- DEVICES VIEW -->
+    <section id="view-devices" class="view active" aria-label="Devices">
+      <div id="banner"></div>
+
+      <div class="panel scanner">
+        <div class="scan-actions" id="scanActions"></div>
+        <label class="switch" id="wakeRow" hidden><input type="checkbox" id="wakeToggle"><span class="sw"></span><span>Keep screen on while scanning</span></label>
+        <p class="scan-note" id="scanNote"></p>
+      </div>
+
+      <div class="stats" id="stats" aria-label="Summary"></div>
+
+      <div class="controls">
+        <div class="search"><svg class="i"><use href="#i-search"/></svg><input id="search" type="search" placeholder="Search name, brand or type" autocomplete="off" aria-label="Search devices"></div>
+        <div class="row2">
+          <select id="sort" aria-label="Sort devices">
+            <option value="signal">Sort: strongest signal</option>
+            <option value="recent">Sort: last seen</option>
+            <option value="first">Sort: first seen</option>
+            <option value="name">Sort: name A–Z</option>
+            <option value="type">Sort: type</option>
+          </select>
+          <label class="switch small"><input type="checkbox" id="portableOnly"><span class="sw"></span><span>Portable only</span></label>
+        </div>
+        <div class="chips-row" id="chips" role="tablist" aria-label="Filter by type"></div>
+      </div>
+
+      <div id="list" class="list" aria-live="polite"></div>
+      <div id="empty" class="empty" hidden></div>
+      <p class="foot">All times are Dubai time (GST, UTC+4). Distances are rough estimates from signal strength.</p>
+    </section>
+
+    <!-- HELP VIEW -->
+    <section id="view-help" class="view" aria-label="Help">
+      <h2 class="h2">Help &amp; setup</h2>
+
+      <div class="panel" id="capPanel"><h3>This device can…</h3><ul class="checks" id="capList"></ul></div>
+
+      <details class="acc" open id="whyWifi">
+        <summary>Why can't it see Wi-Fi?</summary>
+        <div class="acc-body">
+          <p>Web pages are deliberately sandboxed. No browser lets a website scan Wi-Fi networks, read other devices on your Wi-Fi, or list every Bluetooth device nearby. That would let any site track you and the people around you.</p>
+          <p>What a web app <em>can</em> do is use <strong>Web Bluetooth</strong>. With your permission, it can listen to the Bluetooth advertisements that nearby phones, watches, laptops, earbuds, cars and trackers broadcast, and that's what Nearby uses.</p>
+          <p>iPhone Safari has no Web Bluetooth at all, so on iPhone you open Nearby in the free <strong>Bluefy</strong> browser. Seeing Wi-Fi devices or everything automatically needs a native app. See the build plan in the project repo (<code>native-app-plan.md</code>).</p>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>Android (Chrome) — step by step</summary>
+        <div class="acc-body">
+          <ol>
+            <li>Turn on <strong>Bluetooth</strong> and <strong>Location</strong> (Android needs Location on to scan).</li>
+            <li>Open this page in <strong>Chrome</strong> (not inside another app).</li>
+            <li>Tap <strong>Start live scan</strong> if it's offered, then allow the prompt. Otherwise tap <strong>Pick a nearby device</strong>, choose a device in Chrome's list, and repeat to add more. Each pick is saved to your history.</li>
+          </ol>
+          <p><strong>Want continuous scanning?</strong> Some Chrome versions hide it behind a flag:</p>
+          <ol>
+            <li>Copy <code id="flagUrl">chrome://flags/#enable-experimental-web-platform-features</code> <button class="mini" id="copyFlag" type="button">Copy</button></li>
+            <li>Paste it in Chrome's address bar, set it to <strong>Enabled</strong>, tap <strong>Relaunch</strong>.</li>
+            <li>Come back here. <strong>Start live scan</strong> should now appear.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>iPhone — use Bluefy</summary>
+        <div class="acc-body">
+          <ol>
+            <li>Install the free <a href="https://apps.apple.com/us/app/bluefy-web-ble-browser/id1492822055" target="_blank" rel="noopener">Bluefy – Web BLE Browser</a> from the App Store.</li>
+            <li>Open Bluefy and type or paste this page's address. Or tap <strong>Open in Bluefy</strong> on the Devices screen.</li>
+            <li>Tap <strong>Pick a nearby device</strong>, choose a device, repeat to add more.</li>
+          </ol>
+          <p>Safari and Chrome on iPhone can't use Bluetooth from web pages, so they will only show your saved history.</p>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>How are devices identified?</summary>
+        <div class="acc-body">
+          <p>Nearby combines several clues and shows how sure it is:</p>
+          <ul>
+            <li><strong>Name</strong>, such as “Alex's iPhone”, “MacBook Pro”, “Galaxy S24”, “BMW 12345”, “DESKTOP-ABC”.</li>
+            <li><strong>Manufacturer data</strong>: the company ID (Apple, Samsung, Microsoft…) and Apple's Continuity frames, which can reveal AirPods models, Find My tags, and nearby Apple devices.</li>
+            <li><strong>Bluetooth appearance</strong> and <strong>service IDs</strong> (heart-rate band, hands-free car kit, keyboard…).</li>
+          </ul>
+          <p>Many devices hide their name or rotate addresses, so some will stay “Unnamed device”. Tap any device to see why it was classified that way. You can rename it or fix its type, and Nearby remembers your choice.</p>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>Privacy &amp; install</summary>
+        <div class="acc-body">
+          <p>Everything stays on your phone. Nearby has no server, no accounts and no analytics. Your history lives in this browser's local storage and you can wipe it below.</p>
+          <p><strong>Install:</strong> on Android Chrome tap ⋮ → <em>Install app</em>. On iPhone Safari, Share → <em>Add to Home Screen</em> (history only; scanning needs Bluefy).</p>
+        </div>
+      </details>
+
+      <div class="panel tools">
+        <h3>Tools</h3>
+        <div class="btn-row">
+          <button class="btn ghost" id="demoBtn" type="button">Load demo devices</button>
+          <button class="btn ghost" id="exportBtn" type="button">Export history</button>
+          <button class="btn danger" id="clearBtn" type="button">Clear history</button>
+        </div>
+        <p class="muted small" id="verLine"></p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Main">
+    <button class="tab active" data-view="devices" type="button"><svg class="i"><use href="#i-list"/></svg><span>Devices</span></button>
+    <button class="tab" data-view="help" type="button"><svg class="i"><use href="#i-help"/></svg><span>Help</span></button>
+  </nav>
+</div>
+
+<dialog id="sheet" aria-label="Device details"></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript><p style="padding:24px;color:#fff">Nearby needs JavaScript.</p></noscript>
+<script src="classifier.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
